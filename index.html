@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Builder Training Ground</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1 class="hero-title">Stop Using AI.<br>Start Building With It.</h1>
+            <p class="hero-subtitle">The gap between AI users and AI builders is widening every day. Which side are you on?</p>
+            <button class="cta-primary" onclick="scrollToChallenge()">Start the Challenge</button>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">4</span>
+                    <span class="stat-label">Weeks</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">10</span>
+                    <span class="stat-label">Real Projects</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">∞</span>
+                    <span class="stat-label">Leverage</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inspirational Intro Section -->
+    <section class="inspiration-intro">
+        <div class="container">
+            <div class="inspiration-box">
+                <div class="inspiration-quote">
+                    <p class="quote-text">"The AI helped build itself. This isn't a prediction about what might happen someday. This is happening right now."</p>
+                    <p class="quote-context">Here's what most people don't understand yet: <strong>this already happened to us.</strong> We're not making predictions. We're telling you what already occurred in our own work, and warning you that you're next.</p>
+                </div>
+                <div class="inspiration-message">
+                    <h3>The Window Is Closing Fast</h3>
+                    <p>For years, AI improved steadily. Then in 2025, everything accelerated. And then it got faster. And faster again. The teenagers who learn to build with AI <em>right now</em> will have an advantage that compounds every single day. Those who wait will spend years catching up.</p>
+                    <p class="cta-text"><strong>You're not too late. But you need to start today.</strong></p>
+                </div>
+                
+                <div class="article-cta">
+                    <a href="https://x.com/mattshumer_/status/2021256989876109403" target="_blank" rel="noopener noreferrer" class="article-link">
+                        <span class="article-icon">📖</span>
+                        <div class="article-content">
+                            <strong>Read the full story</strong>
+                            <span class="article-subtitle">How AI helped build itself—and what it means for you</span>
+                        </div>
+                        <span class="arrow">→</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Identity Shift Section -->
+    <section class="identity-shift">
+        <div class="container">
+            <h2 class="section-title">Consumer vs Builder</h2>
+            <div class="comparison-grid">
+                <div class="comparison-card consumer">
+                    <div class="card-icon">📱</div>
+                    <h3>AI Consumer</h3>
+                    <ul>
+                        <li>Asks ChatGPT to write essays</li>
+                        <li>Uses AI for quick answers</li>
+                        <li>Treats AI like Google search</li>
+                        <li>Saves 10 minutes here and there</li>
+                        <li>Replaceable skill set</li>
+                    </ul>
+                </div>
+                <div class="comparison-card builder">
+                    <div class="card-icon">⚡</div>
+                    <h3>AI Builder</h3>
+                    <ul>
+                        <li>Designs systems that solve problems</li>
+                        <li>Builds tools others can use</li>
+                        <li>Creates leverage and automation</li>
+                        <li>Multiplies output by 10x</li>
+                        <li>Irreplaceable advantage</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="identity-message">
+                <p><strong>The window is closing.</strong> Right now, experimenting with AI gives you an unfair advantage. In two years, it will be the baseline. The teenagers who build now will lead tomorrow.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4-Week Challenge Section -->
+    <section class="challenge" id="challenge">
+        <div class="container">
+            <h2 class="section-title">The 4-Week Starter Challenge</h2>
+            <p class="section-intro">Four weeks. Four missions. Real skills that compound.</p>
+            
+            <div class="weeks-grid">
+                <!-- Week 1 -->
+                <div class="week-card">
+                    <div class="week-header">
+                        <span class="week-number">Week 1</span>
+                        <h3 class="week-title">Prompt Mastery</h3>
+                    </div>
+                    <p class="week-mission"><strong>Mission:</strong> Learn to control AI output with precision</p>
+                    <div class="week-tasks">
+                        <h4>Tasks:</h4>
+                        <ul>
+                            <li>Write 10 prompts using role, context, and format constraints</li>
+                            <li>Build a personal prompt library (save your best 20)</li>
+                            <li>Test chain-of-thought prompting on a complex problem</li>
+                        </ul>
+                    </div>
+                    <div class="week-outcome">
+                        <strong>Outcome:</strong> A prompt toolkit you can use daily
+                    </div>
+                </div>
+
+                <!-- Week 2 -->
+                <div class="week-card">
+                    <div class="week-header">
+                        <span class="week-number">Week 2</span>
+                        <h3 class="week-title">AI as Thinking Partner</h3>
+                    </div>
+                    <p class="week-mission"><strong>Mission:</strong> Use AI to think better, not just faster</p>
+                    <div class="week-tasks">
+                        <h4>Tasks:</h4>
+                        <ul>
+                            <li>Debate both sides of a decision with AI</li>
+                            <li>Use AI to identify blind spots in your thinking</li>
+                            <li>Run a "pre-mortem" on a goal (what could go wrong?)</li>
+                        </ul>
+                    </div>
+                    <div class="week-outcome">
+                        <strong>Outcome:</strong> Better decisions, clearer thinking
+                    </div>
+                </div>
+
+                <!-- Week 3 -->
+                <div class="week-card">
+                    <div class="week-header">
+                        <span class="week-number">Week 3</span>
+                        <h3 class="week-title">Build Something Real</h3>
+                    </div>
+                    <p class="week-mission"><strong>Mission:</strong> Ship a project someone else can use</p>
+                    <div class="week-tasks">
+                        <h4>Tasks:</h4>
+                        <ul>
+                            <li>Pick one project from the "Build This" section</li>
+                            <li>Use AI to design, code, or automate it</li>
+                            <li>Share it with 3 people and get feedback</li>
+                        </ul>
+                    </div>
+                    <div class="week-outcome">
+                        <strong>Outcome:</strong> A real project in your portfolio
+                    </div>
+                </div>
+
+                <!-- Week 4 -->
+                <div class="week-card">
+                    <div class="week-header">
+                        <span class="week-number">Week 4</span>
+                        <h3 class="week-title">Create Leverage</h3>
+                    </div>
+                    <p class="week-mission"><strong>Mission:</strong> Build systems that work while you sleep</p>
+                    <div class="week-tasks">
+                        <h4>Tasks:</h4>
+                        <ul>
+                            <li>Automate one repetitive task in your life</li>
+                            <li>Create a custom GPT or AI workflow</li>
+                            <li>Document your system so others can replicate it</li>
+                        </ul>
+                    </div>
+                    <div class="week-outcome">
+                        <strong>Outcome:</strong> Time and energy freed up permanently
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skill Progression Section -->
+    <section class="progression">
+        <div class="container">
+            <h2 class="section-title">5-Level Skill Progression</h2>
+            <p class="section-intro">Track your evolution from beginner to unstoppable.</p>
+            
+            <div class="levels-container">
+                <!-- Level 1 -->
+                <div class="level-card">
+                    <div class="level-badge level-1">Level 1</div>
+                    <h3 class="level-name">Apprentice</h3>
+                    <div class="level-milestones">
+                        <p class="milestone">✓ Can write clear, specific prompts</p>
+                        <p class="milestone">✓ Understands basic AI capabilities and limits</p>
+                        <p class="milestone">✓ Uses AI for research and ideation</p>
+                    </div>
+                </div>
+
+                <!-- Level 2 -->
+                <div class="level-card">
+                    <div class="level-badge level-2">Level 2</div>
+                    <h3 class="level-name">Operator</h3>
+                    <div class="level-milestones">
+                        <p class="milestone">✓ Chains prompts for complex workflows</p>
+                        <p class="milestone">✓ Uses AI to analyze and synthesize information</p>
+                        <p class="milestone">✓ Builds custom instructions and templates</p>
+                    </div>
+                </div>
+
+                <!-- Level 3 -->
+                <div class="level-card">
+                    <div class="level-badge level-3">Level 3</div>
+                    <h3 class="level-name">Architect</h3>
+                    <div class="level-milestones">
+                        <p class="milestone">✓ Designs end-to-end AI-powered systems</p>
+                        <p class="milestone">✓ Builds tools and automations others use</p>
+                        <p class="milestone">✓ Integrates multiple AI tools into workflows</p>
+                    </div>
+                </div>
+
+                <!-- Level 4 -->
+                <div class="level-card">
+                    <div class="level-badge level-4">Level 4</div>
+                    <h3 class="level-name">Force Multiplier</h3>
+                    <div class="level-milestones">
+                        <p class="milestone">✓ Creates leverage that scales without effort</p>
+                        <p class="milestone">✓ Ships projects 10x faster than peers</p>
+                        <p class="milestone">✓ Teaches others to build with AI</p>
+                    </div>
+                </div>
+
+                <!-- Level 5 -->
+                <div class="level-card">
+                    <div class="level-badge level-5">Level 5</div>
+                    <h3 class="level-name">Unstoppable</h3>
+                    <div class="level-milestones">
+                        <p class="milestone">✓ Builds businesses and products with AI</p>
+                        <p class="milestone">✓ Operates at a level most can't comprehend</p>
+                        <p class="milestone">✓ Defines the future instead of reacting to it</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Build This Section -->
+    <section class="projects">
+        <div class="container">
+            <h2 class="section-title">Build This</h2>
+            <p class="section-intro">10 projects to prove you're serious. Pick one. Ship it this week.</p>
+            
+            <div class="projects-grid">
+                <!-- School Projects -->
+                <div class="project-category">
+                    <h3 class="category-title">📚 School</h3>
+                    <div class="project-item">
+                        <h4>Study Guide Generator</h4>
+                        <p>Input: your notes. Output: quiz questions, flashcards, and summary sheets.</p>
+                    </div>
+                    <div class="project-item">
+                        <h4>Essay Outline Debugger</h4>
+                        <p>Feed AI your thesis. It finds logical gaps and suggests stronger arguments.</p>
+                    </div>
+                </div>
+
+                <!-- Sports Projects -->
+                <div class="project-category">
+                    <h3 class="category-title">⚽ Sports</h3>
+                    <div class="project-item">
+                        <h4>Training Plan Builder</h4>
+                        <p>Custom workout plans based on your sport, goals, and available equipment.</p>
+                    </div>
+                    <div class="project-item">
+                        <h4>Game Film Analyzer</h4>
+                        <p>Use AI to break down opponent patterns and suggest counter-strategies.</p>
+                    </div>
+                </div>
+
+                <!-- Business Projects -->
+                <div class="project-category">
+                    <h3 class="category-title">💼 Business</h3>
+                    <div class="project-item">
+                        <h4>Side Hustle Validator</h4>
+                        <p>Test business ideas with AI market research and competitor analysis.</p>
+                    </div>
+                    <div class="project-item">
+                        <h4>Cold Email Generator</h4>
+                        <p>Personalized outreach emails that actually get responses.</p>
+                    </div>
+                </div>
+
+                <!-- Creative Projects -->
+                <div class="project-category">
+                    <h3 class="category-title">🎨 Creative</h3>
+                    <div class="project-item">
+                        <h4>Story World Builder</h4>
+                        <p>Create characters, plot arcs, and world details for your novel or game.</p>
+                    </div>
+                    <div class="project-item">
+                        <h4>Content Idea Machine</h4>
+                        <p>Generate 30 days of content ideas for YouTube, TikTok, or your blog.</p>
+                    </div>
+                </div>
+
+                <!-- Personal Growth Projects -->
+                <div class="project-category">
+                    <h3 class="category-title">🧠 Personal Growth</h3>
+                    <div class="project-item">
+                        <h4>Decision Framework Tool</h4>
+                        <p>AI-powered system to evaluate tough choices using your values.</p>
+                    </div>
+                    <div class="project-item">
+                        <h4>Weekly Reflection Assistant</h4>
+                        <p>Automated prompts that help you review wins, losses, and lessons.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Signup Section -->
+    <section class="signup">
+        <div class="container">
+            <div class="signup-box">
+                <h2 class="signup-title">Join the Weekly Challenge</h2>
+                <p class="signup-description">Get one focused mission every week. Build in public. Level up faster.</p>
+                
+                <form class="signup-form" id="signupForm">
+                    <input type="text" placeholder="First Name" required class="form-input">
+                    <input type="email" placeholder="Email" required class="form-input">
+                    <select class="form-input" required>
+                        <option value="">Current Level</option>
+                        <option value="apprentice">Apprentice</option>
+                        <option value="operator">Operator</option>
+                        <option value="architect">Architect</option>
+                        <option value="force-multiplier">Force Multiplier</option>
+                        <option value="unstoppable">Unstoppable</option>
+                    </select>
+                    <button type="submit" class="cta-primary">Start Building</button>
+                </form>
+                
+                <p class="signup-note">No spam. No fluff. Just weekly missions that make you better.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Analytics Dashboard Section -->
+    <section class="analytics-dashboard" id="dashboard">
+        <div class="container">
+            <div class="dashboard-header">
+                <h2 class="section-title">Your Progress Dashboard</h2>
+                <p class="section-intro">Track your journey from consumer to builder</p>
+            </div>
+
+            <div class="dashboard-grid">
+                <!-- Current Level Card -->
+                <div class="dashboard-card level-status">
+                    <div class="card-header">
+                        <h3>Current Level</h3>
+                        <span class="level-icon">🎯</span>
+                    </div>
+                    <div class="level-display">
+                        <div class="level-name-display" id="currentLevelName">Apprentice</div>
+                        <div class="level-progress-bar">
+                            <div class="level-progress-fill" id="levelProgress"></div>
+                        </div>
+                        <p class="progress-text"><span id="progressPercent">0</span>% to next level</p>
+                    </div>
+                </div>
+
+                <!-- Weekly Challenge Progress -->
+                <div class="dashboard-card challenge-progress">
+                    <div class="card-header">
+                        <h3>Challenge Progress</h3>
+                        <span class="challenge-icon">📊</span>
+                    </div>
+                    <div class="weeks-checklist">
+                        <div class="week-item" data-week="1">
+                            <input type="checkbox" id="week1" class="week-checkbox">
+                            <label for="week1">Week 1: Prompt Mastery</label>
+                        </div>
+                        <div class="week-item" data-week="2">
+                            <input type="checkbox" id="week2" class="week-checkbox">
+                            <label for="week2">Week 2: AI as Thinking Partner</label>
+                        </div>
+                        <div class="week-item" data-week="3">
+                            <input type="checkbox" id="week3" class="week-checkbox">
+                            <label for="week3">Week 3: Build Something Real</label>
+                        </div>
+                        <div class="week-item" data-week="4">
+                            <input type="checkbox" id="week4" class="week-checkbox">
+                            <label for="week4">Week 4: Create Leverage</label>
+                        </div>
+                    </div>
+                    <div class="completion-rate">
+                        <strong><span id="completedWeeks">0</span>/4</strong> weeks completed
+                    </div>
+                </div>
+
+                <!-- Projects Shipped -->
+                <div class="dashboard-card projects-shipped">
+                    <div class="card-header">
+                        <h3>Projects Shipped</h3>
+                        <span class="project-icon">🚀</span>
+                    </div>
+                    <div class="project-counter">
+                        <div class="counter-display" id="projectCount">0</div>
+                        <p class="counter-label">Total Projects</p>
+                    </div>
+                    <div class="project-buttons">
+                        <button class="add-project-btn" onclick="addProject()">+ Add Project</button>
+                        <button class="reset-btn" onclick="resetProjects()">Reset</button>
+                    </div>
+                </div>
+
+                <!-- Engagement Stats -->
+                <div class="dashboard-card engagement-stats">
+                    <div class="card-header">
+                        <h3>Engagement Stats</h3>
+                        <span class="stats-icon">📈</span>
+                    </div>
+                    <div class="stats-list">
+                        <div class="stat-item">
+                            <span class="stat-label">Days Active</span>
+                            <span class="stat-value" id="daysActive">1</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Total Clicks</span>
+                            <span class="stat-value" id="totalClicks">0</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Last Visit</span>
+                            <span class="stat-value" id="lastVisit">Today</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Streak</span>
+                            <span class="stat-value" id="streak">1 day</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skill Milestones -->
+                <div class="dashboard-card skill-milestones">
+                    <div class="card-header">
+                        <h3>Skill Milestones</h3>
+                        <span class="milestone-icon">🏆</span>
+                    </div>
+                    <div class="milestones-list">
+                        <div class="milestone-item" data-milestone="prompt-master">
+                            <input type="checkbox" id="milestone1" class="milestone-checkbox">
+                            <label for="milestone1">
+                                <strong>Prompt Master</strong>
+                                <span>Write 20+ effective prompts</span>
+                            </label>
+                        </div>
+                        <div class="milestone-item" data-milestone="first-project">
+                            <input type="checkbox" id="milestone2" class="milestone-checkbox">
+                            <label for="milestone2">
+                                <strong>First Ship</strong>
+                                <span>Complete your first project</span>
+                            </label>
+                        </div>
+                        <div class="milestone-item" data-milestone="automation">
+                            <input type="checkbox" id="milestone3" class="milestone-checkbox">
+                            <label for="milestone3">
+                                <strong>Automation Expert</strong>
+                                <span>Build a working automation</span>
+                            </label>
+                        </div>
+                        <div class="milestone-item" data-milestone="builder">
+                            <input type="checkbox" id="milestone4" class="milestone-checkbox">
+                            <label for="milestone4">
+                                <strong>True Builder</strong>
+                                <span>Ship 5+ projects</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Actions -->
+                <div class="dashboard-card quick-actions">
+                    <div class="card-header">
+                        <h3>Quick Actions</h3>
+                        <span class="action-icon">⚡</span>
+                    </div>
+                    <div class="actions-list">
+                        <button class="action-btn" onclick="scrollToChallenge()">View Challenges</button>
+                        <button class="action-btn" onclick="exportProgress()">Export Progress</button>
+                        <button class="action-btn" onclick="resetDashboard()">Reset Dashboard</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">Built for builders. Not consumers.</p>
+            <p class="footer-subtext">The future belongs to those who experiment now.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
